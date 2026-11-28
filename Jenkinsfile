@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         APP_NAME       = "express-login-ui"
-        IMAGE_NAME     = "adityaghule1509-prog/express-login-ui"
+        IMAGE_NAME     = "aditya0115/express-login-ui"
         CONTAINER_PORT = "3000"
         HOST_PORT      = "3000"
     }
@@ -18,7 +18,7 @@ pipeline {
         stage('Clone Source') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/adityaghule1509-prog/express-login-ui'
+                url: 'https://github.com/aditya0115/express-login-ui'
             }
         }
 
